@@ -5221,6 +5221,1390 @@
       "size": 8603654,
       "added": "2026-09-15",
       "preview": "previews/sky_red_synthwave.png"
+    },
+    {
+      "id": "proton_dlvaunta_default_mashup_ii",
+      "category": "overlay",
+      "name": "!  dlvaunta default mashup II",
+      "sha256": "5319bd7b24fd4be053f9c4cbd3b6d8c23369b0ee3774a8e4d23e5c5d10788067",
+      "size": 207864,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_kesu_main",
+      "category": "overlay",
+      "name": "! Kesu Main",
+      "sha256": "897102b5e4150ae40a779c574e95a1f6231ddc1420c8c4f6e7e91e2529ce4cc5",
+      "size": 10800422,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_kesu_overlay",
+      "category": "overlay",
+      "name": "! Kesu Overlay",
+      "sha256": "c58a1e883579a2bbe7f4e1f0cbc5620bbe2d7226afc7c2a4629ef78d2658347a",
+      "size": 1913,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_bh1rx57_christmas",
+      "category": "overlay",
+      "name": "! §bH1rx57 christmas",
+      "sha256": "31dbf3b838dd492c89151abe4f6157eb03d4ad33d5688eeb234b29fa1d443278",
+      "size": 576652,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_d_pink_pack",
+      "category": "overlay",
+      "name": "&d Pink Pack",
+      "sha256": "5fcf278fb5bda4203d634020f055c2f8209d0ca1adbf56809126cd14331371db",
+      "size": 19958,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_1_21_8_1",
+      "category": "overlay",
+      "name": "1.21.8 (1)",
+      "sha256": "6cc072de0d6b95e5523cae7ef7125806190bc2d74782c9a0fcd81ffd05246685",
+      "size": 32204966,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_1lur_iceblue_subonly",
+      "category": "overlay",
+      "name": "1lur IceBlue SUBONLY",
+      "sha256": "5d7f2f837e46a6db5454ebc85a603d5a364ac22ab0aa1f49c2b1e62ede8202bc",
+      "size": 176100,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_1lur_pack_1",
+      "category": "overlay",
+      "name": "1lur pack (1)",
+      "sha256": "9907255ff8db363c4e7e26aeff0eeeaa7d4cfda21667be94feb7a221c4118b25",
+      "size": 86346332,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_5lquelly_default_edit",
+      "category": "overlay",
+      "name": "5lQuelly_default_edit",
+      "sha256": "808dc0be3527a47eea09778dec14afa9240ee4d11eb914f5978f202652173111",
+      "size": 96896,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_7zuck_private",
+      "category": "overlay",
+      "name": "7Zuck Private",
+      "sha256": "afa440fa2a38ae014b6973d13b796195349600378cb9c99727cd6f9a1ba52cfe",
+      "size": 94328,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_babyblue_destroy_texture",
+      "category": "destroy",
+      "name": "Babyblue Destroy Texture",
+      "sha256": "7ee6881301112d8932445796b48444de4f5264dc4d38aa91ab5be0125e5ce5b9",
+      "size": 7424,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_baseballbeans_clean_pack_1",
+      "category": "overlay",
+      "name": "BaseballBeans Clean Pack (1)",
+      "sha256": "34ef732d465c5bc2c9ad1b0d2e26a371b5d4c4fb996d364e697a0023dca16a20",
+      "size": 97670,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_black_mi6_pack",
+      "category": "overlay",
+      "name": "Black MI6 pack",
+      "sha256": "659764e1f0ffaffcdc14f2aad3f265387264d954629d5d059e6b24fca5325ca8",
+      "size": 106351,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_derayed_black",
+      "category": "overlay",
+      "name": "Derayed Black",
+      "sha256": "a227857853fb75ccd7a96a09bca0c588a4b16afcadfbd52f6a7304d72fbeb5c0",
+      "size": 21461309,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_evantiisky_private_1",
+      "category": "sky",
+      "name": "EvantiiSky (private) (1)",
+      "sha256": "0c31c2af57df408831c56b740ed73aff4c3fdf9474f6bc9d2a9b7d180a533545",
+      "size": 8286582,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_fallen_angel",
+      "category": "overlay",
+      "name": "Fallen Angel",
+      "sha256": "b7ddc0d726a2f8d2a03199b0a46b82a6df4ca17eea83d98d983b1a1cd51986c0",
+      "size": 11424242,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_farmer_pvp",
+      "category": "crystal",
+      "name": "Farmer PvP",
+      "sha256": "f9b640146d69cfeb0eacb27b152523e9cec83e994848c6c0a75da86d4d5d587d",
+      "size": 3264,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_freddihd23_bday_pack",
+      "category": "overlay",
+      "name": "freddihd23_bday_pack",
+      "sha256": "5c7ff19dc568dc4786c1af4d76cd2c732eca73f63b40d0f4bf84e6108d023e32",
+      "size": 169676,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_freddihd23_bday_pack_lila",
+      "category": "overlay",
+      "name": "freddihd23_bday_pack_lila",
+      "sha256": "3e434eec1ecbd7679e05c44831505b1c9a24ddef938b45603223fec4fdb1fa6a",
+      "size": 169462,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_freddihd23_bday_pack_lila_pink",
+      "category": "overlay",
+      "name": "freddihd23_bday_pack_lila_pink",
+      "sha256": "93e2c43dc1f299fcd4f89e8a903ba682f6821363275f9afb46b2396fd2b0eaca",
+      "size": 167741,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_freddihd23_lavendel_edit_1",
+      "category": "overlay",
+      "name": "freddihd23_lavendel_edit (1)",
+      "sha256": "74a5f3aee3a0587b959030565257fbb05f7e2848ce4c8a119f68d2f31f7be69a",
+      "size": 170544,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_freddihd23_purpur_normalecrys",
+      "category": "overlay",
+      "name": "freddihd23_purpur_normaleCRYS",
+      "sha256": "a0e5aff891ca1f9de8739550854f4cbe66df93b987e23204d6b253c5959e6fba",
+      "size": 205058,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_freddihd23_red_brown_xmax",
+      "category": "overlay",
+      "name": "freddihd23_red_brown_xmax",
+      "sha256": "6206b1be11ac0b69a8097135b789db8f6f067848c736951b04fc768a65a111ec",
+      "size": 176271,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_fuji_pinkk",
+      "category": "overlay",
+      "name": "fuji pinkk",
+      "sha256": "766e2c1be708198d311296ee1b4eaee6446a073182142ac5021576ea88ef11eb",
+      "size": 41424536,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_gabi_violet_private",
+      "category": "overlay",
+      "name": "Gabi Violet Private",
+      "sha256": "7bf14bb716f6d99b0e3f2c0bd24b53be029f007eb4470ca81596038269239a78",
+      "size": 82654,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_goat",
+      "category": "overlay",
+      "name": "goat",
+      "sha256": "bc3cf37bb279aeef9f0cfb9e19f5a41086e048a63b1c6fc2e676ef2589e15f36",
+      "size": 209334,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_gonaschristmas",
+      "category": "overlay",
+      "name": "GonasChristmas",
+      "sha256": "2883f3c880cf745bb40a263d28331d51b2cb351fdd5a8ed0b04adf34880ee6d2",
+      "size": 209028,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_gonaschristmasru_stung",
+      "category": "overlay",
+      "name": "GonasChristmasRüstung",
+      "sha256": "990b9e7ea1553614eb68e9fdb85556189ec71c0d5a2e8be68e95d7ff869c1307",
+      "size": 209971,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_gonas_grey_subonly",
+      "category": "overlay",
+      "name": "Gonas_grey_subonly",
+      "sha256": "8ad32e49f70ce65aa705b84c5585b284b7a325a814114cbcb6b0a6570f354904",
+      "size": 66332,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_gonas_subonly_blue_cry",
+      "category": "overlay",
+      "name": "Gonas_Subonly_Blue cry",
+      "sha256": "1c3dae8eeb188c80d2820d7e247939928539e1981f4a59eee9e3539bddd05d81",
+      "size": 49022,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_gonas_subonly_purple_1",
+      "category": "overlay",
+      "name": "Gonas_Subonly_Purple 1",
+      "sha256": "4a23d86f00b6dca704f3c84958f0239fc0f4eee0fb621ec9caf4ef6dad3e461f",
+      "size": 56033,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_gonas_subonly_purple",
+      "category": "overlay",
+      "name": "Gonas_Subonly_Purple",
+      "sha256": "0bf6c3353d22ecae52d44660139093a241286b3da42646f553726b4c986f0fc8",
+      "size": 61333,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_green_destroy_texture",
+      "category": "destroy",
+      "name": "Green Destroy Texture",
+      "sha256": "c658a0d6506366f9270740b895da8c8efef761e95954c23f835d60f3d33e3a9a",
+      "size": 3872,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_green_destroy_texture_2",
+      "category": "destroy",
+      "name": "Green Destroy Texture",
+      "sha256": "8e16eb3a3db36ed0418dda56d3cadc3768c50cb77776be36233224f7573f0d83",
+      "size": 4793,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_halloween_32x_1_21",
+      "category": "overlay",
+      "name": "Halloween-32x-1.21",
+      "sha256": "c677f858536ea687431f4fb4c979f6e2f8e990f7c4585ea3618fa86593c2aabe",
+      "size": 4512062,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_iku_pack",
+      "category": "overlay",
+      "name": "Iku pack",
+      "sha256": "477dff762bd46566dd3644407101f8528c8366d1367978e56f5bc6f39f0fcbc5",
+      "size": 5668104,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_itzrealme_pvp_edit",
+      "category": "overlay",
+      "name": "ItzRealMe PVP Edit",
+      "sha256": "55baf24cff16a32c517cae6b279dc09128616ac43be91603e0f286ce1c1dcdb7",
+      "size": 16375,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_j4nni_christmas_eigene_texture",
+      "category": "overlay",
+      "name": "J4nni Christmas eigene texture",
+      "sha256": "05b64da2360c0f0eb79b85533bc08ee9a2227c9f91d5f54ae19c529e9c5084e4",
+      "size": 8457053,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_j4nni_christmas",
+      "category": "overlay",
+      "name": "J4NNI Christmas",
+      "sha256": "4c546ad8a4d4dcaa774514fd150f91f014aafcf25c7a2332a1bef3ca92697c6f",
+      "size": 8461601,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_j4nni_mono",
+      "category": "overlay",
+      "name": "J4NNI Mono",
+      "sha256": "cdc2745becbc8b440a564f6f64134ad4720964d9ecb8bd3f8bd46ac2c10e6ee4",
+      "size": 5688270,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_j4nni_pvp_pack_blue",
+      "category": "overlay",
+      "name": "J4NNI PvP Pack Blue",
+      "sha256": "c52699bcd58fec485bd81cf9a1b5dd7996d154de9256958145d3fee2c5b89f7f",
+      "size": 7230588,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_j4nni_pvp_pack_white",
+      "category": "overlay",
+      "name": "J4NNI PvP Pack White",
+      "sha256": "38ab8e34a416bb7e343f9a0334f0716e9304f6cb51f73edc6f0a34f207c93b6f",
+      "size": 7122108,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_j4nni_pvp_pack",
+      "category": "overlay",
+      "name": "J4NNI PvP Pack",
+      "sha256": "881b54f771b9e587278f63d28bc602edef60c65d88e3dfac0cbc9ce54aac9582",
+      "size": 7228154,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_j4nni_winter_exclusive",
+      "category": "overlay",
+      "name": "J4NNI Winter Exclusive",
+      "sha256": "79440cab996494006f6fc7413a71615608c54465545b1740d184a30ed211c2ac",
+      "size": 7262292,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_jairomy_pack_pink_purplish_default_by_jairomy",
+      "category": "overlay",
+      "name": "Jairomy Pack - Pink Purplish Default by Jairomy",
+      "sha256": "74683aef9de9f61207ea5bb0f532f840cff2a4c10479bd4f1050028078949296",
+      "size": 26033796,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_k1rbe_2",
+      "category": "overlay",
+      "name": "K1rbe (2)",
+      "sha256": "060675fb0407e02c586b09e7fca6f1ad30b6c7587ab5f5fa1cf11b65b1ff31d4",
+      "size": 19211203,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_k1rbe",
+      "category": "overlay",
+      "name": "K1rbe",
+      "sha256": "ec7ff5f3c6b7784aa851044042e66efcd95b73cd422599923a52ccad7607837a",
+      "size": 30214969,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_kesie_block_overlay",
+      "category": "overlay",
+      "name": "Kesie Block Overlay",
+      "sha256": "20cc126bff4333f07b230fed9490fb27f2a705e0cb949dfb19aeb60ae13598b9",
+      "size": 35895,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_kesu_edit",
+      "category": "overlay",
+      "name": "Kesu Edit",
+      "sha256": "d9f413f571e8a3cbd95c2a18045aee88350fed1baa0d7780e6dd805423ad99c2",
+      "size": 142797,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_kesu_main_qblast_pink_recolor",
+      "category": "overlay",
+      "name": "kesu main qblast pink recolor",
+      "sha256": "734be68868010736207fb0e24ff37b77ddee6cd70fda2c4e69a66d052098f79f",
+      "size": 45578,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_kesu_main_2",
+      "category": "overlay",
+      "name": "Kesu Main",
+      "sha256": "df711cd010cc1eafb3e5526eed477353c8aa814e022e567a86038777f04a1d9b",
+      "size": 12208011,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_kesu_private_1",
+      "category": "overlay",
+      "name": "kesu private (1)",
+      "sha256": "615e0586de02ae68e4db0a7745fcc26d069d308718a7b17b3d8616cb61797e37",
+      "size": 110125,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_kesu_private",
+      "category": "overlay",
+      "name": "Kesu Private",
+      "sha256": "84805a449940b3a8440c7aa634efd4bcfac8d7a8aa081a10992c736456b52c8e",
+      "size": 11745997,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_keyz_blue_mashup",
+      "category": "overlay",
+      "name": "keyz Blue Mashup",
+      "sha256": "f5764dc6a6e05e33f4795c0fff0303f6dc35c93b7b7df7fe0fba620b4b597d7f",
+      "size": 60747,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_kinos_blood_pack",
+      "category": "overlay",
+      "name": "Kinos Blood Pack",
+      "sha256": "1017b421f22e413ec5c1098562eb74a2789090a4644fac4aca5251b4c35912d2",
+      "size": 131902,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_kinos_long_ribbon_violet",
+      "category": "overlay",
+      "name": "Kinos Long Ribbon Violet",
+      "sha256": "0cc165518f076c2718e0d0a7c3d17b5735e61b814333c23a615b0f6251f748dc",
+      "size": 78733,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_kirbe_pink_pearl_pack",
+      "category": "overlay",
+      "name": "kirbe pink pearl pack",
+      "sha256": "1f7d214f4fc57b075b14a2d79ee3a72a5a640e5586684e04f2f706a91fd16f16",
+      "size": 16029,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_1_5k_purple_x_lethifer",
+      "category": "overlay",
+      "name": "Koray 1.5k Purple x Lethifer",
+      "sha256": "a888d386029212a2f2b0f89b91c8477e507e06f8ea26af384633ceb0eb5b0104",
+      "size": 1774694,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_baby_blau",
+      "category": "overlay",
+      "name": "Koray baby blau",
+      "sha256": "69409225b84f00deaba14eccba534bec39790ce53b62f2d0e8f6c3c41fee6895",
+      "size": 156489,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_beige",
+      "category": "overlay",
+      "name": "Koray Beige",
+      "sha256": "eed19bca1df4f82bbcbc5470df45be14464fc6c2697f04885d79aaa85e5e12f3",
+      "size": 98388,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_grau",
+      "category": "overlay",
+      "name": "koray grau",
+      "sha256": "ba494e63f0a8a866ff62080da2d950099205f957424336c4d5a1837437351d63",
+      "size": 1141745,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_grey_tier_2",
+      "category": "overlay",
+      "name": "Koray grey tier 2",
+      "sha256": "f06c6bb4688a755a0f8a979b0d60e3fecd9ce5b6af34bcd54e3711e201a452c5",
+      "size": 1801167,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_grey_v2",
+      "category": "overlay",
+      "name": "koray grey v2",
+      "sha256": "5cbb6e2aaae537745ccb341e901569212ab9a08e5c75caca075bc800c9a7c86f",
+      "size": 1043246,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_halloween_glas",
+      "category": "overlay",
+      "name": "Koray Halloween Glas",
+      "sha256": "7434aa6333847d7f900c9e44acdd00dd55c9e7d462a92361a1bc4de9ec2c4ec9",
+      "size": 203230,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_halloween",
+      "category": "overlay",
+      "name": "Koray Halloween",
+      "sha256": "eee2b8b05e0bbbe988e5da1f8bb7f8a33271220f21be111f51674e4311ae6888",
+      "size": 203549,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_mauve",
+      "category": "overlay",
+      "name": "Koray mauve",
+      "sha256": "11b3334c72362309367f0b8cc17c0f324eff1b1ba3a678437037fe7ffdc4d6fc",
+      "size": 73726,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_pink",
+      "category": "overlay",
+      "name": "Koray Pink",
+      "sha256": "28a2e75ffa1c657a26b824237e7e59cfb3b8315d97a6ece327d736f748ba0a9c",
+      "size": 169439,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_private",
+      "category": "overlay",
+      "name": "Koray private",
+      "sha256": "417b53bd186d5cb244214a323a9018abf51d1f88307c0e154ff095ca2247b8ee",
+      "size": 95243,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_purple_v1_1",
+      "category": "overlay",
+      "name": "Koray Purple v1 (1)",
+      "sha256": "77decf141883d6e96e3709085d4000e590b3f1002a5fcfda8df9a3cf18aea2a7",
+      "size": 45768,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_sky_aurora",
+      "category": "sky",
+      "name": "Koray Sky - Aurora",
+      "sha256": "5649cdee85ce038837ab1f4a72e12793d2b61051a2e13b2bc5b08dce3ab12d62",
+      "size": 522198,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_sky_clean_blue",
+      "category": "sky",
+      "name": "Koray Sky - Clean Blue",
+      "sha256": "e259d1c75060001f87008d9e30ad0e9f895a7921a1a885e9bbe1b5d69d80d96b",
+      "size": 184720,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_sky_galaxie",
+      "category": "sky",
+      "name": "Koray Sky - Galaxie",
+      "sha256": "7de18e6900cb1fc611734769fd93c5f846b7a8d5385de6d86cfa82230af594f9",
+      "size": 1156280,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_sky_sonnenuntergang",
+      "category": "sky",
+      "name": "Koray Sky - Sonnenuntergang",
+      "sha256": "b6e048692941ae006dc1a7f6bec15761aa76dd626c383b4320609e0f1db8979c",
+      "size": 287636,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_sky_sternennacht",
+      "category": "sky",
+      "name": "Koray Sky - Sternennacht",
+      "sha256": "939b0b8b48a5e4df4afdd964e7a793bb626f318588f5ed60dee4059ace14baa3",
+      "size": 168994,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_styles_blau",
+      "category": "overlay",
+      "name": "Koray Styles Blau",
+      "sha256": "d83245c936e55a7cf9009a24f8794373cf3dd0c54f681dd40874700c47093f21",
+      "size": 135256,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_styles_bordeaux",
+      "category": "overlay",
+      "name": "Koray Styles Bordeaux",
+      "sha256": "d107f641c44dafa38cdfc6fe7b408ab6677cd2fd5160bd20276c6d5f7b3f0a9b",
+      "size": 129425,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_styles_braun",
+      "category": "overlay",
+      "name": "Koray Styles Braun",
+      "sha256": "b16b937e6e9a842914a20fdca2021c6927fc7aef12c017dc468004368e5ee86d",
+      "size": 129337,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_styles_cyan",
+      "category": "overlay",
+      "name": "Koray Styles Cyan",
+      "sha256": "ae270d3e053ceaedf885daea18406b1d2aa3db05b0ba37ddb5ccc69dd71e0b75",
+      "size": 135730,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_styles_dunkelblau",
+      "category": "overlay",
+      "name": "Koray Styles Dunkelblau",
+      "sha256": "b41107348f231bfe99ceafab17853965fb8cc2aa7f6255d69f4cc1558ec3717c",
+      "size": 132057,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_styles_eisblau",
+      "category": "overlay",
+      "name": "Koray Styles Eisblau",
+      "sha256": "118673026b11429e942fc0b4b61f3131bc704d951ed86ecc870a78a2555b7bc9",
+      "size": 133351,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_styles_gelb",
+      "category": "overlay",
+      "name": "Koray Styles Gelb",
+      "sha256": "785c6259b3fc569c42ab78cfe1c2d24948a6e1d8c64b5546474d4bc60edd3895",
+      "size": 135069,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_styles_gold",
+      "category": "overlay",
+      "name": "Koray Styles Gold",
+      "sha256": "312fe99a11f4c6168e8e58eff6709d98fac4037fe880295b98a14feeb93cd649",
+      "size": 134951,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_styles_grau",
+      "category": "overlay",
+      "name": "Koray Styles Grau",
+      "sha256": "8a74716475d9c80ca43d580952f3b5c8242657df1b8975cfac0c5cb54d016b07",
+      "size": 128217,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_styles_gru_n",
+      "category": "overlay",
+      "name": "Koray Styles Grün",
+      "sha256": "c44288521caf853dd1f7773942fa0ce7b05e85ab4b91672f452b6f35ddf4e8c7",
+      "size": 134398,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_styles_hellblau",
+      "category": "overlay",
+      "name": "Koray Styles Hellblau",
+      "sha256": "0015762810a298ce1ced1eff4eaaf3479c2bff7bd342b5f5505b9a89d234450f",
+      "size": 132653,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_styles_koralle",
+      "category": "overlay",
+      "name": "Koray Styles Koralle",
+      "sha256": "cef7edc6178c31136375fae78dd4d6ccacb11068fcb588d47a8a6c22d06f65a8",
+      "size": 133845,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_styles_lavendel",
+      "category": "overlay",
+      "name": "Koray Styles Lavendel",
+      "sha256": "ff69498fdb0fb482587ef3f12c4876930be762bcdbf2d68f39a131f2c3238039",
+      "size": 133274,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_styles_lila",
+      "category": "overlay",
+      "name": "Koray Styles Lila",
+      "sha256": "8b29a43ba2ffbc32f2220636420906788a9ff59de723b8ca9e9c36930798fb01",
+      "size": 134570,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_styles_limette",
+      "category": "overlay",
+      "name": "Koray Styles Limette",
+      "sha256": "898bba04628d126b6a430f391a8c586fb6e2d31189478ddebfa86d056fc95102",
+      "size": 135023,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_styles_magenta",
+      "category": "overlay",
+      "name": "Koray Styles Magenta",
+      "sha256": "dfa59ec9bf40083160cec176eebfa95092c5776022c73118f50360ce6ae6141c",
+      "size": 134547,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_styles_mint",
+      "category": "overlay",
+      "name": "Koray Styles Mint",
+      "sha256": "bdaef58420b2cc42e4848d0219e9de7780c5cd0803359109a4e1595b2bf14e60",
+      "size": 134733,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_styles_orange",
+      "category": "overlay",
+      "name": "Koray Styles Orange",
+      "sha256": "cb55c0f1dd5245d76a7fca8cb02d88afae1dde04158d0384f9399fa84d3ca903",
+      "size": 134281,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_styles_pfirsich",
+      "category": "overlay",
+      "name": "Koray Styles Pfirsich",
+      "sha256": "f8c7465af778f7f94cf0a73d78989e74cd123614ac5a03c975ecbb935bbb3aeb",
+      "size": 133962,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_styles_pink",
+      "category": "overlay",
+      "name": "Koray Styles Pink",
+      "sha256": "0fc9b58b850f6a44e36e1ec05fb470c9d78e1c0bcb012058222c99daede9e378",
+      "size": 134991,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_styles_rosa",
+      "category": "overlay",
+      "name": "Koray Styles Rosa",
+      "sha256": "a03b9203dbc27ebecd3e5b3453f4d39e7b4700e04f5deb4c63f1bd2c8e472ff0",
+      "size": 134012,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_styles_rot",
+      "category": "overlay",
+      "name": "Koray Styles Rot",
+      "sha256": "628eba1a821b8b40d5093a8102d690b28e415261ff98bf17649fd7d0335d1ecc",
+      "size": 133140,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_styles_schwarz",
+      "category": "overlay",
+      "name": "Koray Styles Schwarz",
+      "sha256": "09ef84203b5e2d3dd18839069b769d3bf0bda83c91681d7727c07005f1e87a08",
+      "size": 118417,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_styles_smaragd",
+      "category": "overlay",
+      "name": "Koray Styles Smaragd",
+      "sha256": "62e19c2bc22644d7b86b572c1adda566590fc694ce9b6f32c24a8994d1a25f0f",
+      "size": 132139,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_styles_violett",
+      "category": "overlay",
+      "name": "Koray Styles Violett",
+      "sha256": "1846ebf216c8e38112c1a0e752ce271eb662493694a61430ce7e258646ea4f93",
+      "size": 133910,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_styles_wei",
+      "category": "overlay",
+      "name": "Koray Styles Weiß",
+      "sha256": "40707f9661eb7156c8c2d07efd502881702f61aecd58b831554c5f5d275a434a",
+      "size": 126738,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_t3_black",
+      "category": "overlay",
+      "name": "Koray T3 black",
+      "sha256": "a380ce78c08e57c918b3a99a6a8089a352cf8606ebcd705c8c23907a1adbfb4a",
+      "size": 145362,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_t3_cyan",
+      "category": "overlay",
+      "name": "Koray T3 Cyan",
+      "sha256": "e26f06750cec645a20d2fe4e7e399d6f2a8e791f371ebfb0d539ea0904efa9ba",
+      "size": 1954266,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_t3_white_blue",
+      "category": "overlay",
+      "name": "Koray t3 white blue",
+      "sha256": "b1812e10b61838271db0e08ea4473f19c627ace355e660e06395e69389fe5399",
+      "size": 154938,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_weihnachts_pack",
+      "category": "overlay",
+      "name": "Koray Weihnachts Pack",
+      "sha256": "e65216966c88e01a4b80c9edd150f69b36d898c476c03c3035499a13d855df52",
+      "size": 1797128,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_xmas",
+      "category": "overlay",
+      "name": "Koray Xmas",
+      "sha256": "4b97bbc84c50fbf1b680602d6aa647a4919bdfd8d8b963363dbf4926b860e146",
+      "size": 85702,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_styles_mix_3qm6fx00dw",
+      "category": "overlay",
+      "name": "Koray-Styles-Mix-3qm6fx00dw",
+      "sha256": "b0f3b385b5c5cca1d2264d8f76cb464865dfaff18264a9a4be66bb383fb7c994",
+      "size": 5539969,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_blue_2",
+      "category": "overlay",
+      "name": "Koray_Blue (2)",
+      "sha256": "1879434735b5c9f678dbfdeb2f838f4b3078ed618153a251a41945435ca156aa",
+      "size": 311736,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_galaxy",
+      "category": "overlay",
+      "name": "Koray_galaxy",
+      "sha256": "6114a2f9b6aff31a7ad2001cae62907a850b51996dee673139d9885ab8377f14",
+      "size": 243035,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_lavendel_1",
+      "category": "overlay",
+      "name": "Koray_Lavendel (1)",
+      "sha256": "bddee2923ea75b8c783a422e3a98b760ae24d4a7659913eac909210df1624341",
+      "size": 27034,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_pink_2",
+      "category": "overlay",
+      "name": "Koray_pink",
+      "sha256": "134519df7857564d861e6694d80d6af1a10a944b09dfd0e80b3d604a2629d181",
+      "size": 73821,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_koray_purple_1",
+      "category": "overlay",
+      "name": "Koray_purple (1)",
+      "sha256": "ce4c300a83954484a9a7140393fbf71cb522fc63a8a54f0bdbbc579aacdfd5a9",
+      "size": 61178,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_l1iamo_christmas_green",
+      "category": "overlay",
+      "name": "L1iamo Christmas-Green",
+      "sha256": "cfe8cda7a44c5b9b3b97f951052a9e90f091189b89e581af94271c3840302849",
+      "size": 186381,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_l1iamo_christmas_lebkuchenbraun_normal_gap",
+      "category": "overlay",
+      "name": "L1iamo Christmas-Lebkuchenbraun-Normal-Gap",
+      "sha256": "a3ebeac1312ec936a8c2cee7da75aafc8a7688453b6cb97c1ed66bfe2a507655",
+      "size": 186417,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_l1iamo_christmas_lebkuchenbraun",
+      "category": "overlay",
+      "name": "L1iamo Christmas-Lebkuchenbraun",
+      "sha256": "18c147d906adb57661db3f646f3c8b38bfc03be0f8f1f63564ba034ec373e0aa",
+      "size": 189672,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_l1iamo_christmas_pack",
+      "category": "overlay",
+      "name": "L1iamo Christmas-Pack",
+      "sha256": "15ce1b761367272774739cba78a2f2cf257e330185d4a2071aa6517596d726fa",
+      "size": 183801,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_l1iamo_christmas_pink",
+      "category": "overlay",
+      "name": "L1iamo Christmas-Pink",
+      "sha256": "e3f9a2d7c2989ea5b9c6853ebf879819f493fc5cd1d632d44286c19400d20805",
+      "size": 187070,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_ledgemain_cheats_pack_1",
+      "category": "overlay",
+      "name": "ledgemain cheats pack (1)",
+      "sha256": "5f8b702542e58c9b74993911119398c1f122a2a58f6c142579cc9560d5149873",
+      "size": 22231,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_lethifer_porzellan",
+      "category": "overlay",
+      "name": "Lethifer Porzellan",
+      "sha256": "7c91fa79ad676857a5e505993c1d179ddabb83c2f51f2429608948866f345937",
+      "size": 220528,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_lila_sub_pack",
+      "category": "overlay",
+      "name": "Lila sub pack",
+      "sha256": "9b0eb80c9fa0e1baf4ee99232820cdbc3a8befe294334776e707c6b7db67bfa8",
+      "size": 142413,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_low_fire_1_21_11",
+      "category": "overlay",
+      "name": "Low Fire 1.21.11",
+      "sha256": "9a37047cfd4fd4875a30cae750f5f60032fe3844a883434f719245a07970e054",
+      "size": 3858,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_lyticzz",
+      "category": "overlay",
+      "name": "lyticzz",
+      "sha256": "3c033c65c52d70db5d20369af6e3e2215f195c84cd7cefe858c3a7fe3edd88bb",
+      "size": 159138,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_lyticzz_2",
+      "category": "overlay",
+      "name": "lyticzz",
+      "sha256": "b88bb06fd916e84d1039216da068901f6b8eafbc78c1cd67338eaf1cc97fc649",
+      "size": 162085,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_lyticzz_lyticzz",
+      "category": "overlay",
+      "name": "lyticzz/lyticzz",
+      "sha256": "a3b25cdaaae9a76048a2921ec438c2c1d99924ad9d8d075d0bf157109e2b4a85",
+      "size": 41626,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_lyticz_s_overlay_pink",
+      "category": "overlay",
+      "name": "Lyticz´s Overlay Pink",
+      "sha256": "0d8e1153bf1c49b24be07a95b62bf8f07fca5087f722bb0bcc015761830861b4",
+      "size": 170325,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_minazuki",
+      "category": "overlay",
+      "name": "minazuki",
+      "sha256": "c25d87b82a7e8abd3c78f31d4ec32190701d37821a3e2e846a3ac854cd1464a1",
+      "size": 35871257,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_monochrome",
+      "category": "overlay",
+      "name": "MonoChrome",
+      "sha256": "aaf9b7e8b9b582fc0ca04d90c0ac23c2114b69859e5e4672aab991af91553eb3",
+      "size": 103347,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_monster_white",
+      "category": "overlay",
+      "name": "Monster White",
+      "sha256": "f1f3a7079fc3b6c66912a90d4f886b76897047f0f1fe06b4a5230b15e74991a1",
+      "size": 50471,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_mr_blue_sky",
+      "category": "overlay",
+      "name": "mr blue sky",
+      "sha256": "12daf0320ebb0720b90ebb10a14304d5a17e536b85a06fdc85fed8e1f7022422",
+      "size": 30663359,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_munkcart",
+      "category": "overlay",
+      "name": "munkcart",
+      "sha256": "ac5c45b7bc9d7a4ebd7f8c359e1f1af035333593a431d316c6c1413a0eb65c93",
+      "size": 9599573,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_munni_blue_like_rem",
+      "category": "overlay",
+      "name": "munni blue like rem",
+      "sha256": "c2d86d1ffe6f6105b243f157779d33e542ed07585d53071d3eb37b61ecb4019e",
+      "size": 40923837,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_navik_restored_v2",
+      "category": "overlay",
+      "name": "navik restored v2",
+      "sha256": "fafb31a98686ddcd36b7a96aee691f9e9dd42d4e50d02e51a885a57346b02ab2",
+      "size": 60620,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_navik_silver_private",
+      "category": "overlay",
+      "name": "navik silver private",
+      "sha256": "ff7ecbcef9903d4eeb52c608019c542f22faf614d2c1019e5d79c804def23b5d",
+      "size": 292432,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_no_fire",
+      "category": "overlay",
+      "name": "No Fire",
+      "sha256": "7cddc381f79fd0ecbec4c074a72641c0d7e2bdb5aeb25f769bdb32035c373b15",
+      "size": 1564,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_nyki0rs_white_pack",
+      "category": "overlay",
+      "name": "Nyki0rs white pack",
+      "sha256": "c2a9ec83102e6fbe75f9bb48163d148944eacf5617733acc0a1cea9dbdaf1c80",
+      "size": 145201,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_pack_mach_overlay",
+      "category": "overlay",
+      "name": "Pack mach overlay",
+      "sha256": "84faed22bf4002244eedb5c289b014c45c6bd03fb157d8031650c309d9649eaa",
+      "size": 887971,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_pink_destroy_texture",
+      "category": "destroy",
+      "name": "Pink destroy texture",
+      "sha256": "2683187c084de8c9d6f4bc51f52a50d8d63928bf9307222f634ec0a7602c8a03",
+      "size": 7446,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_pink_v2_destroy_texture",
+      "category": "destroy",
+      "name": "Pink v2 destroy texture",
+      "sha256": "6e7e806fc9277b72aae728cc38d5c88b8ea8e6f6e1f039390327e1dc2b1cdbb7",
+      "size": 5951,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_purple_destroy_texture",
+      "category": "destroy",
+      "name": "Purple destroy texture",
+      "sha256": "28b9e4846f45273e58aa1f2db1249e9c3763205e16a9f0b64ae8a343dbb934f9",
+      "size": 7523,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_purple_v2_destroy_texture",
+      "category": "destroy",
+      "name": "Purple v2 Destroy Texture",
+      "sha256": "0952aebc0cc601729e0c3c59b9c0b2a49726f94f28b9f7934289314546aefee8",
+      "size": 7492,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_red_destroy_texture",
+      "category": "destroy",
+      "name": "Red Destroy Texture",
+      "sha256": "93c5cd35356a6f7b5d7ab3c226182677a406678a01c7eb73136bcc5d1aead4e1",
+      "size": 7384,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_red_lavish",
+      "category": "overlay",
+      "name": "red lavish",
+      "sha256": "0eed3bd9c765358b28795871695f609adeedcfc1ae9ce4df4cfbdf444ea7a2c8",
+      "size": 50598,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_rqtc_pack",
+      "category": "overlay",
+      "name": "rqtc pack",
+      "sha256": "17f590622c3eb9188332acf8335eedbcad77796ff2187201fb9ffd856e6942b1",
+      "size": 196963,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_starry_night_sky_overlay",
+      "category": "sky",
+      "name": "Starry Night Sky Overlay",
+      "sha256": "0d12dcaccab8651414b10962e2989a73fb8063863dd4480a3f0097ec9bb8aeae",
+      "size": 6548887,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_testmastersigma",
+      "category": "overlay",
+      "name": "testmastersigma",
+      "sha256": "c40dba2290909010cb47c28180b373177e118989ef6e0803b7d8111c2c8ebd5e",
+      "size": 3617119,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_texturen_mix_live",
+      "category": "overlay",
+      "name": "Texturen-Mix-Live",
+      "sha256": "fda72350efd137d2d122c19c7fd2948d57c3f3a8d58c77aa3618ac222f28fc36",
+      "size": 1778460,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_w_crystals",
+      "category": "overlay",
+      "name": "w crystals",
+      "sha256": "cd25aed1e672cf37472cf9e52d7d2c6be874c3ece52834cca6691e2f45980ceb",
+      "size": 1787231,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_wamplythievery",
+      "category": "overlay",
+      "name": "WamplyThievery",
+      "sha256": "c74f5c1fc0420d2edb1dcd45399f164107a6054c56a0422671cfacdfc83ea010",
+      "size": 12637138,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_wamplythieverycrystals",
+      "category": "overlay",
+      "name": "WamplyThieveryCrystals",
+      "sha256": "2a4d7ece48e9a4cf4460b875dfd0ac16e05d3363afb7110eee4955532d3dda29",
+      "size": 12645549,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_warden_pack",
+      "category": "overlay",
+      "name": "Warden Pack",
+      "sha256": "7ba7fa2b8af5634f486ee7091e86bfc14764dfbc5b7cb02d5f3e1a5c755f68e1",
+      "size": 25188404,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_weihnachts_pack",
+      "category": "overlay",
+      "name": "Weihnachts pack",
+      "sha256": "5f749cd57f0d88b2d517a6d842a2694ad29d6ab900524a24322220fc4de8eded",
+      "size": 1792970,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_white_blue_6",
+      "category": "overlay",
+      "name": "White blue (6)",
+      "sha256": "499cf26b349a5a16568d1d2fc3615f0fac37c435abea4a8168e1155e81bc6fd8",
+      "size": 11470142,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_wisteria_1_21",
+      "category": "overlay",
+      "name": "Wisteria 1.21+",
+      "sha256": "ef9b0354ea61f445e48f56db4e80eb7c5f0ea23b2ee96c94658f0815b5cf3822",
+      "size": 5745131,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_xgomme_private_mashup",
+      "category": "overlay",
+      "name": "xGomme private mashup",
+      "sha256": "095a3be4ecdbf23bac67e7c294d264c291cfd19e69533f5046c433f2a06e1af8",
+      "size": 91694,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_xgomme_snow_overlay_1",
+      "category": "overlay",
+      "name": "xGomme Snow Overlay (1)",
+      "sha256": "ebb2537f5c46ca91eee29325b90a700e97b8364f1b3906b97df3a55d4529b345",
+      "size": 1500,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_yangbubu_private_edited_v2",
+      "category": "overlay",
+      "name": "yangbubu private edited V2",
+      "sha256": "b7c9b8819c4018fed60d19a069439dfd85b4910edba12fcd3fb842dcb7c0f074",
+      "size": 104387,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_zanswhitecustom",
+      "category": "overlay",
+      "name": "ZansWhiteCustom",
+      "sha256": "ec2b7c97f18a38839383073054eba5a8d1960dcd7473990d26a89ecb8f978b0c",
+      "size": 9867430,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_zdy_default",
+      "category": "overlay",
+      "name": "zdy Default",
+      "sha256": "54caf478e1c74e6ca29bfac4a96d3c3db315cf6c472db72e1bd89333d0715e6b",
+      "size": 10162,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_zenith_skys_3",
+      "category": "sky",
+      "name": "Zenith Skys (3)",
+      "sha256": "88ac5c61529472a12d289452f17ab0d195a7322f89762a533adbffa9c7c67cec",
+      "size": 19735892,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_2l1gru_n",
+      "category": "overlay",
+      "name": "§2L1Grün",
+      "sha256": "1b60740e732305e2431728521322cee7a1a7031f07db4188ca89c925155c3710",
+      "size": 9656856,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_3_lseymeennn_1k_special",
+      "category": "overlay",
+      "name": "§3§lSeymeennn 1k Special",
+      "sha256": "574685bfca3f86008aae9ce2abf270690dc5e402255c443a2334d893c7bae5e7",
+      "size": 260381,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_4h1rx57_halloween",
+      "category": "overlay",
+      "name": "§4H1rx57 Halloween",
+      "sha256": "1b5fc04662a0fa6944925a7f918250d3350dd3dbdb4acd369b732152929fcf06",
+      "size": 572553,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_4l1rot",
+      "category": "overlay",
+      "name": "§4L1Rot",
+      "sha256": "474c9f772129f0590057d62ff53766fbbe3f27f3a4c1b06d9504944acff909b9",
+      "size": 9656448,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_5crystalpwp_dsky_fpack",
+      "category": "sky",
+      "name": "§5CrystalPwP §dSky §fPack",
+      "sha256": "4b34eee2914365ace2f6dd7afead28d8083d4016ff45e20248861a2cd02e12dc",
+      "size": 103827381,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_5l1exclusive_purple",
+      "category": "overlay",
+      "name": "§5L1Exclusive Purple",
+      "sha256": "de9da2cdaed17d87a99ca9a53b12781d14cc014c3191cb913fc8b38335354037",
+      "size": 9015659,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_5l1lavendel",
+      "category": "overlay",
+      "name": "§5L1Lavendel",
+      "sha256": "1365d134842de33b3d47c7697255f8b9496152badae47c8b287861d0052708f6",
+      "size": 9657008,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_6l1gold",
+      "category": "overlay",
+      "name": "§6L1Gold",
+      "sha256": "30e5b808ec8afd9db7ec2bb1e5e0334147528a8ac90b154aabce12b920e28e80",
+      "size": 9655799,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_8l1schwarz",
+      "category": "overlay",
+      "name": "§8L1Schwarz",
+      "sha256": "cc682807e1249f9aff7f328ca54adc663814540eebf9b1fbd4df10b91d471bb3",
+      "size": 9654241,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_bfluffy_clouds_sky_overlay_1_20_1",
+      "category": "sky",
+      "name": "§bFluffy Clouds Sky Overlay (1.20) (1)",
+      "sha256": "412ff092d6816c09851e8b9247ee7b702850ec25918b00ebcd93946e8485c019",
+      "size": 16081706,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_bl1baby_blau",
+      "category": "overlay",
+      "name": "§bL1Baby Blau",
+      "sha256": "f78907aacfa3e98d01242aa9bae21531517e6d32c0aeb66d142e790c2ecba190",
+      "size": 9656899,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_bl1iamo_private_baby_blue",
+      "category": "overlay",
+      "name": "§bL1iamo Private Baby Blue",
+      "sha256": "70a90839add83be92991480ffcd593e82dd27f718a5638235407f7812fe77271",
+      "size": 8244344,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_cl1exclusive_red",
+      "category": "overlay",
+      "name": "§cL1Exclusive Red",
+      "sha256": "253cc05f2eb1741155b1bf7cc55ffe8473e5e9f091ef518b8fe4e283f1c326bd",
+      "size": 9015640,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_d_l_seymeennns_vanilla_pack",
+      "category": "overlay",
+      "name": "§d§l Seymeennns Vanilla pack",
+      "sha256": "7375daa43f1f30d023615fa93f7224d3f555e1c7a05d33b769dc4c0f53a7007e",
+      "size": 12615216,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "proton_fl1exclusive_white",
+      "category": "overlay",
+      "name": "§fL1Exclusive White",
+      "sha256": "f7b72834027597668f32ab1beddf9454671159ebf21ae62dca9fa08dcb8b17d4",
+      "size": 9014635,
+      "added": "2026-12-13"
     }
   ]
 }
