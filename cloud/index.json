@@ -6605,6 +6605,54 @@
       "sha256": "f7b72834027597668f32ab1beddf9454671159ebf21ae62dca9fa08dcb8b17d4",
       "size": 9014635,
       "added": "2026-12-13"
+    },
+    {
+      "id": "proton_droschke_overlay_fixed",
+      "category": "overlay",
+      "name": "Droschke Overlay Fixed",
+      "sha256": "99392356dbb5a227f5d5dee70f52ebe14fc4d218d0f268cfc3cb675494de2d65",
+      "size": 1592760,
+      "added": "2026-12-16"
+    },
+    {
+      "id": "proton_lethifer_celagone",
+      "category": "overlay",
+      "name": "Lethifer Celagone",
+      "sha256": "8db59af02bcc46bad1ebb8e213ef97381c44758759b94363c1aa9c8ee0a1e5af",
+      "size": 52932,
+      "added": "2026-12-16"
+    },
+    {
+      "id": "proton_lethifer_christmas_blue",
+      "category": "overlay",
+      "name": "Lethifer Christmas Blue",
+      "sha256": "fa2d0813a6e048e62d0ed4d5409201b2d855ef4d66ada57d69d1565b1363c49f",
+      "size": 185671,
+      "added": "2026-12-16"
+    },
+    {
+      "id": "proton_lethifer_cyan",
+      "category": "overlay",
+      "name": "Lethifer Cyan",
+      "sha256": "3d8525ea884b53a409e6b4e312c0433ca7c09dbc8750fca86c7b05a74c452f28",
+      "size": 191094,
+      "added": "2026-12-16"
+    },
+    {
+      "id": "proton_lethifer_lavender",
+      "category": "overlay",
+      "name": "Lethifer Lavender",
+      "sha256": "915c0c459009b9121ae74960a1900b330f80011553a43941c2a2e2ebeb6d9941",
+      "size": 52485,
+      "added": "2026-12-16"
+    },
+    {
+      "id": "proton_lethifer_porzellan_1",
+      "category": "overlay",
+      "name": "Lethifer Porzellan (1)",
+      "sha256": "a16b6801acd65f0790721ef5d31e77e9bd75e8348e1414d2a673e7b69bd48d53",
+      "size": 220532,
+      "added": "2026-12-16"
     }
   ]
 }
